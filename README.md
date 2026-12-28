@@ -1,4 +1,4 @@
-# 2027 Countdown (Hanoi / Bangkok)
+# 2026 Countdown (Hanoi / Bangkok)
 
 A stunning, atmospheric, and real-time countdown to the year 2027, synchronized to the Indochina Time (ICT) zone (Hanoi/Bangkok). This project blends high-end typography, particle physics simulations, and generative AI to create a unique "New Year" anticipation experience.
 
@@ -88,7 +88,7 @@ A stunning, atmospheric, and real-time countdown to the year 2027, synchronized 
 Navigate to `utils/timeUtils.ts` and modify `TARGET_DATE`. 
 Currently set to:
 ```typescript
-// December 31, 2026 at 17:00:00 UTC = January 1, 2027 at 00:00:00 GMT+7
+// December 31, 2025 at 17:00:00 UTC = January 1, 2026 at 00:00:00 GMT+7
 const TARGET_DATE = new Date(Date.UTC(2026, 11, 31, 17, 0, 0)).getTime();
 ```
 
